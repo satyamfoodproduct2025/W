@@ -5,8 +5,8 @@ A comprehensive library management system with advanced features for student man
 ## 🌐 Live URLs
 
 - **Sandbox Environment**: https://3000-itbw2w15vsxdcmptjszuu-b32ec7bb.sandbox.novita.ai
-- **Production** (Cloudflare Pages): Coming soon after deployment
-- **GitHub Repository**: Will be added after push
+- **GitHub Repository**: https://github.com/satyamfoodproduct2025/W
+- **Production** (Cloudflare Pages): Deploy via: `npm run deploy:prod` (after configuring API key)
 
 ## ✨ Main Features
 
